@@ -1,0 +1,172 @@
+
+// var data =[1,2,3,4,5];
+// console.log(data[0],data[3]);
+
+
+//objects
+--------------
+ex1:
+
+let person ={
+    name:"arun",
+    age:23,
+    loc:"banglore"
+}
+person.job="nodejsdeveloper"; // element adding
+person.contactnumber=33232343424455;
+person.gender='M';
+console.log(person);
+var data=true;
+console.log(typeof(data));
+
+ex2:
+
+let person ={
+    name:"appu"
+}
+person.number=3322;
+person.number=463274372;
+person.name="wqgevdghs";
+console.log(person);
+
+function f1(num){
+    let n=num+2;
+    console.log(n);
+}
+f1(2);
+
+
+//NestedLoops
+-------------
+
+StarPatterns:
+--------------
+Pattern1:
+---------
+
+function RightAngleTriangle(n){
+    for(var i=1;i<=n;i++){
+        var row=" ";
+        for(var  j=1;j<=i;j++){
+            row+=("x ");
+        }
+        console.log(row);
+    }
+}
+RightAngleTriangle(4);
+
+
+
+Pattern2:
+------------
+
+function InverseRightAngleTriangle(n){
+    for(var i=1;i<=n;i++){
+        var row="";
+        for(var j=1;j<=n-i+1;j++){
+            row+="x ";
+        }
+        console.log(row);
+    }
+}
+InverseRightAngleTriangle(5);
+
+
+
+Pattern3:
+----------
+
+function LeftAngledTriangle(n){
+    for(var i=1;i<=n;i++){
+        var row="";
+        for(var j=1;j<=2*n-i;j++){
+            row+=" ";
+        }
+        for(var k=1;k<=i;k++){
+            row+="x";
+    }
+    console.log(row);
+}
+}
+LeftAngledTriangle(5);
+
+
+Pattern4:
+----------
+
+function InverseLeftAngledTriangle(n){
+    for(var i=1;i<=n;i++){
+        var row="";
+        for(var j=1;j<=2*i-1;j++){
+            row+=" ";
+            
+        }
+        for(var k=1;k<=n-i-1;k++){
+            row+="x ";
+        }
+        console.log(row);
+    }
+}
+InverseLeftAngledTriangle(4);
+
+Pattern5:
+---------
+
+function Pyramid(n){
+    for(var i=1;i<=n;i++){
+        var row="";
+        for(var j=1;j<=2*n-i;j++){
+            row+=" ";
+            
+        }
+        for(var k=1;k<=2*i-1;k++){
+            row+="x ";
+        }
+        console.log(row);
+    }
+}
+
+
+Pyramid(5);
+-----------
+function InvertedPyramid(n){
+    for(var i=n-1;i>0;i--){
+        var row="";
+        for(var j=1;j<=2*n-i;j++ ){
+            row+=" ";
+        }
+        for(var k=1;k<=2*i-1;k++){
+            row+="x";
+        }
+        console.log(row);
+    }
+}
+InvertedPyramid(5);
+
+
+Pattern6:
+---------
+
+function Diamond(n){
+    for(var i=1;i<=n;i++){
+        var row="";
+        for(var j=1;j<=2*n-i;j++){
+            row+=" ";
+            
+        }
+        for(var k=1;k<=2*i-1;k++){
+            row+="x ";
+        }
+        console.log(row);
+    }
+    for(var k=i-1;k>0;k--){
+      var row="";
+        for(var j=1;j<=2*n-i;j++){
+            row+=" ";
+        }
+        for(var k=1;k<=2*i-1;k++){
+            row+="x ";
+        }
+        console.log(row);
+    }
+}
